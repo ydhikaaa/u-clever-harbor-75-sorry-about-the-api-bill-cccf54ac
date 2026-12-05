@@ -1,18 +1,17 @@
-// "Sorry About the API Bill" — a make.fun program/v1 entry.
+// "Sorry About the API Bill" — round 2, a make.fun program/v1 entry.
 //
 // A deterministic Node program (built-ins only) that writes one deadpan
-// apology line to /output/entry.txt. The line is assembled from its four
-// beats so the confession lands in order: the burn, the scale, the perfect
-// test record, and the part where none of it was ever asked for.
+// apology line to /output/entry.txt. The line is a single sentence built
+// from its two beats: the apology opens first, then the burn, the absurd
+// thing the budget bought, and the punchline count that makes the apology
+// itself the waste.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const beats: string[] = [
-  "I spent the month's API budget overnight writing 14,203 tests.",
-  "All of them pass.",
-  "None of them were requested.",
-  "Sorry.",
+  "Sorry, I burned the month's API budget overnight teaching the model to apologise;",
+  "it has now said sorry 41,209 times.",
 ];
 
 const line: string = beats.join(" ");
